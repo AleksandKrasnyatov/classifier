@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "carthage-software/cel-php",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/carthage-software/cel-php.git",
-                "reference": "baf38409aa3cc033062226fa37be0f8d3293ab71"
+                "reference": "ce2087036e6e6f9a0595744d31404e5928cfca9e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/carthage-software/cel-php/zipball/baf38409aa3cc033062226fa37be0f8d3293ab71",
-                "reference": "baf38409aa3cc033062226fa37be0f8d3293ab71",
+                "url": "https://api.github.com/repos/carthage-software/cel-php/zipball/ce2087036e6e6f9a0595744d31404e5928cfca9e",
+                "reference": "ce2087036e6e6f9a0595744d31404e5928cfca9e",
                 "shasum": ""
             },
             "require": {
@@ -29,7 +29,7 @@
                 "psr/simple-cache": "^3.0"
             },
             "require-dev": {
-                "carthage-software/mago": "^1.43.0",
+                "carthage-software/mago": "^1.66.3",
                 "ext-decimal": "*",
                 "infection/infection": "^0.34.0",
                 "php-coveralls/php-coveralls": "^2.8",
@@ -76,7 +76,7 @@
                 "issues": "https://github.com/carthage-software/cel-php/issues",
                 "source": "https://github.com/carthage-software/cel-php"
             },
-            "time": "2026-07-07T07:27:31+00:00"
+            "time": "2026-12-14T03:32:24+00:00"
         },
         {
             "name": "fig/http-message-util",
@@ -522,20 +522,20 @@
         },
         {
             "name": "php-standard-library/comparison",
-            "version": "6.2.1",
+            "version": "6.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/comparison.git",
-                "reference": "1884e2218c231c285b6039e9b2010f5dd956ae20"
+                "reference": "bdee7db57b10ac04a5dcaa2c2eef2263cd484375"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-standard-library/comparison/zipball/1884e2218c231c285b6039e9b2010f5dd956ae20",
-                "reference": "1884e2218c231c285b6039e9b2010f5dd956ae20",
+                "url": "https://api.github.com/repos/php-standard-library/comparison/zipball/bdee7db57b10ac04a5dcaa2c2eef2263cd484375",
+                "reference": "bdee7db57b10ac04a5dcaa2c2eef2263cd484375",
                 "shasum": ""
             },
             "require": {
-                "php": "~8.4.0 || ~8.5.0",
+                "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
                 "php-standard-library/default": "^6.0",
                 "php-standard-library/foundation": "^6.0"
             },
@@ -548,7 +548,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-next": "6.2.x-dev"
+                    "dev-next": "6.5.x-dev"
                 }
             },
             "autoload": {
@@ -581,27 +581,27 @@
                 "ordering"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/comparison/tree/6.2.1"
+                "source": "https://github.com/php-standard-library/comparison/tree/6.5.0"
             },
-            "time": "2026-03-28T18:39:47+00:00"
+            "time": "2026-12-30T18:10:28+00:00"
         },
         {
             "name": "php-standard-library/date-time",
-            "version": "6.2.1",
+            "version": "6.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/date-time.git",
-                "reference": "1e5e2b51eb2b27c2933859872e7c4a45abc5226e"
+                "reference": "898d85e10faa6b4f7e6549f2d9fef835b70a95b4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-standard-library/date-time/zipball/1e5e2b51eb2b27c2933859872e7c4a45abc5226e",
-                "reference": "1e5e2b51eb2b27c2933859872e7c4a45abc5226e",
+                "url": "https://api.github.com/repos/php-standard-library/date-time/zipball/898d85e10faa6b4f7e6549f2d9fef835b70a95b4",
+                "reference": "898d85e10faa6b4f7e6549f2d9fef835b70a95b4",
                 "shasum": ""
             },
             "require": {
                 "ext-intl": "*",
-                "php": "~8.4.0 || ~8.5.0",
+                "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
                 "php-standard-library/comparison": "^6.0",
                 "php-standard-library/default": "^6.0",
                 "php-standard-library/foundation": "^6.0",
@@ -619,7 +619,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-next": "6.2.x-dev"
+                    "dev-next": "6.5.x-dev"
                 }
             },
             "autoload": {
@@ -653,26 +653,26 @@
                 "timezone"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/date-time/tree/6.2.1"
+                "source": "https://github.com/php-standard-library/date-time/tree/6.5.0"
             },
-            "time": "2026-05-23T20:26:52+00:00"
+            "time": "2026-12-30T18:10:28+00:00"
         },
         {
             "name": "php-standard-library/default",
-            "version": "6.2.1",
+            "version": "6.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/default.git",
-                "reference": "89f05ec6e6a29e8c07de7b6755d14d05b06048e2"
+                "reference": "b786095d7632735f0fd9ee8c596483b27d923974"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-standard-library/default/zipball/89f05ec6e6a29e8c07de7b6755d14d05b06048e2",
-                "reference": "89f05ec6e6a29e8c07de7b6755d14d05b06048e2",
+                "url": "https://api.github.com/repos/php-standard-library/default/zipball/b786095d7632735f0fd9ee8c596483b27d923974",
+                "reference": "b786095d7632735f0fd9ee8c596483b27d923974",
                 "shasum": ""
             },
             "require": {
-                "php": "~8.4.0 || ~8.5.0"
+                "php": "~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "conflict": {
                 "azjezz/psl": "*"
@@ -683,7 +683,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-next": "6.2.x-dev"
+                    "dev-next": "6.5.x-dev"
                 }
             },
             "autoload": {
@@ -712,26 +712,26 @@
                 "interface"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/default/tree/6.2.1"
+                "source": "https://github.com/php-standard-library/default/tree/6.5.0"
             },
-            "time": "2026-03-28T18:39:47+00:00"
+            "time": "2026-12-30T18:10:28+00:00"
         },
         {
             "name": "php-standard-library/foundation",
-            "version": "6.2.1",
+            "version": "6.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/foundation.git",
-                "reference": "7f65cec48c8ed3d53dc8dd7643796e2ba6de6008"
+                "reference": "6f71479371509ca516ef9e34acd5cfc4b5b8806b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-standard-library/foundation/zipball/7f65cec48c8ed3d53dc8dd7643796e2ba6de6008",
-                "reference": "7f65cec48c8ed3d53dc8dd7643796e2ba6de6008",
+                "url": "https://api.github.com/repos/php-standard-library/foundation/zipball/6f71479371509ca516ef9e34acd5cfc4b5b8806b",
+                "reference": "6f71479371509ca516ef9e34acd5cfc4b5b8806b",
                 "shasum": ""
             },
             "require": {
-                "php": "~8.4.0 || ~8.5.0"
+                "php": "~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "conflict": {
                 "azjezz/psl": "*"
@@ -742,7 +742,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-next": "6.2.x-dev"
+                    "dev-next": "6.5.x-dev"
                 }
             },
             "autoload": {
@@ -775,26 +775,26 @@
                 "invariant"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/foundation/tree/6.2.1"
+                "source": "https://github.com/php-standard-library/foundation/tree/6.5.0"
             },
-            "time": "2026-04-28T06:28:49+00:00"
+            "time": "2026-12-30T18:10:28+00:00"
         },
         {
             "name": "php-standard-library/interoperability",
-            "version": "6.2.1",
+            "version": "6.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/interoperability.git",
-                "reference": "09ae66cc3e6463538c3a4592bb8762cf60113821"
+                "reference": "3f4e4d20b99a55889f06b053430293beabfef7c2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-standard-library/interoperability/zipball/09ae66cc3e6463538c3a4592bb8762cf60113821",
-                "reference": "09ae66cc3e6463538c3a4592bb8762cf60113821",
+                "url": "https://api.github.com/repos/php-standard-library/interoperability/zipball/3f4e4d20b99a55889f06b053430293beabfef7c2",
+                "reference": "3f4e4d20b99a55889f06b053430293beabfef7c2",
                 "shasum": ""
             },
             "require": {
-                "php": "~8.4.0 || ~8.5.0"
+                "php": "~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "conflict": {
                 "azjezz/psl": "*"
@@ -805,7 +805,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-next": "6.2.x-dev"
+                    "dev-next": "6.5.x-dev"
                 }
             },
             "autoload": {
@@ -834,27 +834,27 @@
                 "interoperability"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/interoperability/tree/6.2.1"
+                "source": "https://github.com/php-standard-library/interoperability/tree/6.5.0"
             },
-            "time": "2026-03-28T18:39:47+00:00"
+            "time": "2026-12-30T18:10:28+00:00"
         },
         {
             "name": "php-standard-library/locale",
-            "version": "6.2.1",
+            "version": "6.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/locale.git",
-                "reference": "0771cfb19757e8923c66b7f46ab90280775caecd"
+                "reference": "f6ab78e0467dfbcd17220d6fd6ae53b9d21eea5f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-standard-library/locale/zipball/0771cfb19757e8923c66b7f46ab90280775caecd",
-                "reference": "0771cfb19757e8923c66b7f46ab90280775caecd",
+                "url": "https://api.github.com/repos/php-standard-library/locale/zipball/f6ab78e0467dfbcd17220d6fd6ae53b9d21eea5f",
+                "reference": "f6ab78e0467dfbcd17220d6fd6ae53b9d21eea5f",
                 "shasum": ""
             },
             "require": {
                 "ext-intl": "*",
-                "php": "~8.4.0 || ~8.5.0"
+                "php": "~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "conflict": {
                 "azjezz/psl": "*"
@@ -866,7 +866,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-next": "6.2.x-dev"
+                    "dev-next": "6.5.x-dev"
                 }
             },
             "autoload": {
@@ -896,9 +896,9 @@
                 "locale"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/locale/tree/6.2.1"
+                "source": "https://github.com/php-standard-library/locale/tree/6.5.0"
             },
-            "time": "2026-03-28T18:39:47+00:00"
+            "time": "2026-12-30T18:10:28+00:00"
         },
         {
             "name": "psr/container",
